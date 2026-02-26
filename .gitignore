@@ -1,0 +1,4 @@
+.DS_Store
+events.log
+server
+__pycache__/
